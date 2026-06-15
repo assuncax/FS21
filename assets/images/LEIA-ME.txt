@@ -1,0 +1,11 @@
+Coloque aqui os arquivos de imagem do site:
+
+- logo.png  -> logo do FS21 (PNG com fundo transparente ou SVG). Exibido no topo.
+- hero.jpg  -> foto de fundo do topo da página (recomendado: 1920x1080 ou maior).
+
+Mantenha exatamente esses nomes. Se preferir outros nomes/formatos,
+atualize as referencias em index.html (logo) e assets/css/styles.css (hero).
+
+Sem esses arquivos o site funciona normalmente:
+- sem logo.png: aparece o logo em texto "FS21".
+- sem hero.jpg: o topo exibe apenas o gradiente azul/preto.
