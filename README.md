@@ -1,4 +1,4 @@
-mit# FS21 — Treino Físico Funcional
+# FS21 — Treino Físico Funcional
 
 Landing page institucional do studio **FS21 Treino Físico Funcional**, localizado em Americana/SP.
 Site estático (HTML, CSS e JavaScript puros), sem dependências de build.
